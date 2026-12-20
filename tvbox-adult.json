@@ -48,6 +48,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_88195273",
+      "name": "🎬极速资源",
+      "type": 1,
+      "api": "https://jszyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_a8fedf19",
       "name": "🎬魔都资源",
       "type": 1,
@@ -142,15 +151,6 @@
       "name": "🎬豪华资源",
       "type": 1,
       "api": "https://hhzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_88195273",
-      "name": "🎬极速资源",
-      "type": 1,
-      "api": "https://jszyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
